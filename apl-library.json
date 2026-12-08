@@ -1,0 +1,20 @@
+{
+  "name": "setuptools_dso",
+  "package": "setuptools_dso",
+  "version": "1.0.0",
+  "title": "مكتبة setuptools_dso — مكتبة setuptools_dso للغة APL للغة APL",
+  "description": "مكتبة setuptools_dso للغة APL. كلمات عربية للغة APL تلف حزمة setuptools_dso.",
+  "entry": "setuptools_dso_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "setuptools_dso"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "setuptools_dso"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-setuptools_dso"
+}
