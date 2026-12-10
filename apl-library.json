@@ -3,7 +3,7 @@
  "package": "setuptools_dso",
  "version": "1.0.0",
  "title": "مكتبة setuptools_dso للغة APL",
- "description": "مكتبة setuptools_dso للغة APL. كلمات عربية للغة APL تلف حزمة setuptools_dso.",
+ "description": "بناء مكتبات مشتركة غير بايثونية بأسماء عربية: الترجمة والتحقق.",
  "entry": "setuptools_dso_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
